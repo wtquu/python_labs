@@ -203,10 +203,13 @@ def students_from_json(path) -> list[dict]:
     return students
 ```
 students_input:
+
 ![че-то случилося приключилося](https://github.com/wtquu/python_labs/blob/main/images/lab08/ex02.png)
 
 students_bad:
+
 ![че-то случилося приключилося](https://github.com/wtquu/python_labs/blob/main/images/lab08/ex03.png)
 
 Вывод:
+
 ![че-то случилося приключилося](https://github.com/wtquu/python_labs/blob/main/images/lab08/ex04.png)
